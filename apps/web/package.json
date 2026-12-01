@@ -23,7 +23,7 @@
     "axios": "^1.16.1",
     "bootstrap-icons": "^1.13.1",
     "framer-motion": "^11.0.0",
-    "i18next": "^23.11.5",
+    "i18next": "^26.3.4",
     "i18next-browser-languagedetector": "^8.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
